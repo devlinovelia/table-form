@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>table-form</title>
+        <style>
+	table, th, td {
+		border: solid 1px black;
+        }
+</style>
+    </head>
+    <body>
+        <ol>
+            <li>
+                <h1><u>TABLE</u></h1>
+                <h1>対戦結果</h1>
+                <h2>第73回JABA九州大会</h2>
+                <h3>2021年5月9日(日) 9:00</h3>
+                <h3>試合会場：オーヴィジョンスタジアム下関</h3>
+                <table style="width:100%; text-align: center;">
+                    <tr>
+                        <td>チーム名</td>
+                        <td>1</td><td>2</td><td>3</td><td>4</td><td>5</td><td>6</td><td>7</td><td>8</td><td>9</td><td>計</td>            
+                    </tr>
+                    <tr>
+                        <td>パナソク</td>
+                        <td>0</td><td>0</td><td>0</td><td>0</td><td>1</td><td>0</td><td>3</td><td>0</td><td>3</td><td>7</td>
+                    </tr>
+                    <tr>
+                        <td>Honda熊本</td>
+                        <td>0</td><td>1</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>1</td>
+                    </tr>
+                </table>
+                <br>
+                <table style="width: 100%;">
+                    <tr>
+                        <td rowspan="5">バッテリー</td>
+                        <td colspan="5">Honda熊本</td>
+                        <td colspan="5">パナソニック</td>
+                    </tr>
+                    <tr>
+                        <td colspan="5">
+                            投手：島袋、福田、横川、内田、高山、中津<br>
+                            捕手：竹葉
+                        </td>
+                        <td>投手：榎本 捕手：川上
+                        </td>
+                    </tr>
+                </table>
+            </li>
+            <li>
+                <h1><u>FORM</u></h1>
+                <h2>お問い合わせ</h2>
+                <form>
+                    <label>お名前 [必須]</label>
+                    <input type="text"><br>
+                    <br>
+                    <label>メールアドレス [必須]</label>
+                    <input type="text"><br>
+                    <br>
+                    <label>電話番号[任意]</label>
+                    <input type="text"><br>
+                    <br>
+                    <label>ご用件 [必須]</label>
+                    <select>
+                        <option value="" hidden>選択してください</option>
+                        <option>書籍についてのご質問(個人のお客様)</option>
+                        <option>書籍についてのご質問(取次・書店様)</option>
+                        <option>書籍についてのご質問(メディア関係者様) </option>
+                        <option>アルバイト・パートに関するお問い合わせ</option>
+                        <option>仕事のご依頼・お問い合わせ</option>
+                        <option>外部スタッフのご希望(フリーの方、制作会社様)</option>
+                        <option>その他のお問合せ</option>
+                    </select><br>
+                    <br>
+                    <label>お問い合わせ内容 [必須]</label><br>
+                    <textarea></textarea><br>
+                    <button type="button">確認</button>
+                </form>
+            </li>
+        </ol>
+    </body>
+</html>
